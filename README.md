@@ -11,6 +11,7 @@ The scripts are a cut-down copy of [cllpse/brwsr-cef](https://github.com/cllpse/
 1. Set the `CEF_PASSPHRASE` secret once.
 2. Put the version in `CEF_VERSION`, named as in the [official archives](https://cef-builds.spotifycdn.com/index.html).
 3. Run the *Build CEF* workflow. A later version of the same branch starts from the previous build's objects.
+   *Check for a new CEF* runs once a day and starts *Build CEF* by itself for a newer stable release that has no run yet.
 4. Download `cef-distrib-linux64`, decrypt the `.gpg` file with `gpg --decrypt` and check it against the `.sha256` file.
 
 CEF and Chromium are under BSD licences, and Chromium's FFmpeg is under the LGPL.
